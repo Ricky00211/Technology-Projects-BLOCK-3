@@ -73,7 +73,11 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 ## Deliverables
 Include:
 - Screenshot of file permissions
+- <img width="1920" height="1200" alt="20261127_113621_grim" src="https://github.com/user-attachments/assets/46807ea1-cb41-4850-9bce-3f9bf92af8af" />
+
 - Screenshot of hash results
+- <img width="1920" height="1200" alt="20261127_113622_grim" src="https://github.com/user-attachments/assets/f5719c12-d1ea-4729-ba28-c2630ebae522" />
+
 - Answers to questions
 - Reflection
     >Explain how this activity demonstrated the CIA triad.
